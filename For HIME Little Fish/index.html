@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Fish Companion</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ตัววิดีโอปลาที่ลากได้ + กล่องข้อความอยู่เหนือปลาเสมอ -->
+  <div id="fish-stage" class="fish-stage" style="left: 50%; top: 58%;">
+    <div id="speech-bubble" class="speech-bubble" role="status" aria-live="polite"></div>
+
+    <div id="fish-bounce" class="fish-bounce">
+      <video id="fish-video" src="fish.mp4" autoplay loop muted playsinline></video>
+    </div>
+  </div>
+
+  <!-- ชั้นอาหารปลาที่ค่อย ๆ ตกลงมา (อยู่หน้าวิดีโอปลา) -->
+  <div id="food-layer" class="food-layer"></div>
+
+  <!-- ชั้นฟองอากาศ (อยู่หน้าวิดีโอปลา / จิ้มแตกได้ / ชนปลาก็แตก) -->
+  <div id="bubble-layer" class="bubble-layer"></div>
+
+  <!-- แผงคุมเพลงพื้นหลัง -->
+  <div class="audio-controls">
+    <button id="toggle-bgm" type="button">open</button>
+    <label for="volume-slider">music</label>
+    <input id="volume-slider" type="range" min="0" max="1" step="0.02" value="0.4" />
+  </div>
+  <audio id="bgm" src="bgm.mp3" autoplay loop preload="auto"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
